@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+.stApp {
+    background-color: #FAFAFA;
+    font-family: 'Inter', sans-serif;
+}
+
+.block-container {
+    padding-top: 2rem !important;
+    max-width: 760px !important;
+}
+
+.chat-header {
+    text-align: center;
+    padding: 1.6rem 0 1rem 0;
+    border-bottom: 1px solid #EBEBEB;
+    margin-bottom: 1.4rem;
+}
+
+.chat-header h1 {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #111111;
+    letter-spacing: -0.01em;
+}
+
+.chat-header p {
+    font-size: 0.82rem;
+    color: #888888;
+    margin-top: 0.3rem;
+}
+
+.status-dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    background: #22C55E;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+}
+
+.msg-row {
+    display: flex;
+    margin-bottom: 0.9rem;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.msg-row.user {
+    flex-direction: row-reverse;
+}
+
+.avatar {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.8rem;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+.avatar.bot { background: #F0F0F0; color: #444; }
+.avatar.user { background: #111111; color: #FFFFFF; }
+
+.bubble {
+    max-width: 72%;
+    padding: 0.75rem 1rem;
+    border-radius: 16px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+}
+
+.bubble.bot {
+    background: #FFFFFF;
+    color: #111111;
+    border: 1px solid #E8E8E8;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+}
+
+.bubble.user {
+    background: #111111;
+    color: #FFFFFF;
+    border-bottom-right-radius: 4px;
+}
+
+.timestamp {
+    font-size: 0.7rem;
+    color: #BBBBBB;
+    margin-top: 3px;
+    padding: 0 4px;
+}
+
+.quick-label {
+    font-size: 0.75rem;
+    color: #AAAAAA;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+}
+
+.stButton > button {
+    background: #FFFFFF !important;
+    color: #333333 !important;
+    border: 1px solid #DEDEDE !important;
+    border-radius: 20px !important;
+    font-size: 0.82rem !important;
+    padding: 0.3rem 0.9rem !important;
+    font-family: 'Inter', sans-serif !important;
+    transition: all 0.15s ease !important;
+}
+
+.stButton > button:hover {
+    background: #111111 !important;
+    color: #FFFFFF !important;
+    border-color: #111111 !important;
+}
+
+.stTextInput > div > div > input {
+    border: 1px solid #E0E0E0 !important;
+    border-radius: 24px !important;
+    padding: 0.65rem 1.2rem !important;
+    font-family: 'Inter', sans-serif !important;
+    font-size: 0.92rem !important;
+    background: #FFFFFF !important;
+    color: #111111 !important;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.04) !important;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: #111111 !important;
+    box-shadow: 0 0 0 2px rgba(17,17,17,0.08) !important;
+}
+
+section[data-testid="stSidebar"] {
+    background: #FFFFFF;
+    border-right: 1px solid #EBEBEB;
+}
+
+section[data-testid="stSidebar"] .stButton > button {
+    width: 100%;
+    justify-content: center;
+    border-radius: 8px !important;
+}
