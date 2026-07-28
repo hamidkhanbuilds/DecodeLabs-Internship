@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+
+:root {
+    --blue: #4361EE;
+    --purple: #3A0CA3;
+    --pink: #F72585;
+    --teal: #4CC9F0;
+    --dark: #1a1a2e;
+    --mid: #16213e;
+    --bg: #F8F9FF;
+    --white: #ffffff;
+    --border: rgba(67, 97, 238, 0.12);
+    --text: #2d2d44;
+    --muted: #6b7280;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: var(--text);
+}
+
+.stApp {
+    background-color: var(--bg);
+}
+
+.topbar {
+    background: linear-gradient(135deg, var(--dark) 0%, var(--mid) 100%);
+    border-radius: 12px;
+    padding: 1.2rem 1.8rem;
+    margin-bottom: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 4px 24px rgba(67, 97, 238, 0.18);
+}
+
+.topbar-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+}
+
+.topbar-sub {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.55);
+    font-weight: 500;
+    letter-spacing: 0.04em;
+}
+
+.section-label {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 0.6rem;
+    margin-top: 0.2rem;
+}
+
+.section-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 1.8rem 0;
+}
+
+.metric-card {
+    border-radius: 10px;
+    padding: 1.2rem 1rem;
+    text-align: center;
+    border: 1px solid var(--border);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    background: var(--white);
+}
+
+.card-blue  { border-top: 3px solid var(--blue); }
+.card-purple { border-top: 3px solid var(--purple); }
+.card-pink  { border-top: 3px solid var(--pink); }
+.card-teal  { border-top: 3px solid var(--teal); }
+
+.metric-num {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--dark);
+    line-height: 1.1;
+}
+
+.metric-lbl {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--muted);
+    margin-top: 0.3rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.pred-box {
+    background: linear-gradient(135deg, var(--dark), var(--mid));
+    border-radius: 12px;
+    padding: 1.6rem 1.4rem;
+    text-align: center;
+    box-shadow: 0 4px 16px rgba(67, 97, 238, 0.2);
+}
+
+.pred-label {
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+    margin-bottom: 0.5rem;
+}
+
+.pred-value {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+section[data-testid="stSidebar"] {
+    background-color: var(--white);
+    border-right: 1px solid var(--border);
+}
+
+.sidebar-head {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 1rem;
+}
+
+.sidebar-section {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+}
+
+.sidebar-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 1rem 0;
+}
+
+.footer {
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--muted);
+    padding: 1.5rem 0 0.5rem;
+    border-top: 1px solid var(--border);
+    margin-top: 1rem;
+}
+
+.stDataFrame {
+    border-radius: 8px;
+    border: 1px solid var(--border) !important;
+    overflow: hidden;
+}
+
+div[data-testid="stSlider"] > label {
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--text);
+}
+
+div[data-testid="stRadio"] label {
+    font-size: 0.88rem;
+}
