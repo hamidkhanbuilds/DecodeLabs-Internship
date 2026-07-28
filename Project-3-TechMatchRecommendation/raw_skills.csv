@@ -1,0 +1,26 @@
+job_role,skills
+Data Scientist,python machine_learning statistics pandas numpy scikit_learn data_analysis sql visualization tensorflow keras deep_learning probability
+Machine Learning Engineer,python tensorflow pytorch keras deep_learning scikit_learn mlops docker kubernetes model_deployment algorithms data_pipelines
+Data Analyst,sql excel python pandas tableau power_bi data_visualization statistics reporting business_intelligence data_cleaning
+Backend Developer,python java nodejs rest_api sql databases docker git microservices authentication postgresql mongodb
+Frontend Developer,html css javascript react vuejs typescript responsive_design ui_ux figma git accessibility animations
+Full Stack Developer,html css javascript react nodejs python sql git docker rest_api databases authentication deployment
+DevOps Engineer,docker kubernetes aws azure gcp ci_cd jenkins git linux bash infrastructure_as_code monitoring terraform
+Cloud Architect,aws azure gcp cloud_computing networking security serverless microservices cost_optimization devops terraform kubernetes
+Cybersecurity Analyst,networking security penetration_testing linux firewalls siem encryption vulnerability_assessment python bash ethical_hacking
+AI Research Scientist,python deep_learning pytorch tensorflow research mathematics statistics nlp computer_vision reinforcement_learning publications
+NLP Engineer,python nlp transformers huggingface bert spacy nltk text_classification sentiment_analysis language_models pytorch tensorflow
+Computer Vision Engineer,python opencv deep_learning pytorch tensorflow image_processing cnn object_detection yolo keras numpy
+Robotics Engineer,python ros c++ control_systems sensors kinematics embedded_systems matlab simulation computer_vision automation
+Data Engineer,python sql spark hadoop airflow etl data_pipelines kafka postgresql mongodb aws cloud_computing distributed_systems
+Business Intelligence Developer,sql power_bi tableau excel data_warehousing etl reporting dashboards database_design business_analysis
+Mobile App Developer,swift kotlin react_native flutter java android ios ui_ux firebase rest_api git agile
+Game Developer,unity c++ c_sharp unreal_engine opengl game_physics animation 3d_modelling graphics shaders javascript
+Blockchain Developer,solidity ethereum web3 smart_contracts cryptography javascript python decentralized_apps security consensus_algorithms
+Embedded Systems Engineer,c c++ microcontrollers arduino raspberry_pi rtos hardware_programming sensors assembly linux protocols
+Site Reliability Engineer,linux docker kubernetes python bash monitoring alerting ci_cd git aws distributed_systems incident_management
+Systems Analyst,sql databases business_analysis uml requirements_gathering documentation agile project_management stakeholder_communication process_modeling
+Product Manager,product_roadmap agile scrum user_research data_analysis stakeholder_management wireframing market_analysis kpis communication
+UI UX Designer,figma sketch adobe_xd user_research wireframing prototyping usability_testing css html accessibility design_systems
+Database Administrator,sql postgresql mysql oracle mongodb performance_tuning backup_recovery query_optimization security database_design
+Quantitative Analyst,python r statistics mathematics financial_modeling machine_learning numpy pandas risk_analysis optimization algorithms
